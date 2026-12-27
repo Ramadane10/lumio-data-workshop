@@ -1,0 +1,13 @@
+# Données non utilisées dans cet atelier
+commandes.parquet
+
+# Ancienne base de test
+database/atelier.duckdb
+
+# Fichiers temporaires DuckDB
+*.wal
+*.tmp
+
+# Fichiers système
+.DS_Store
+Thumbs.db
